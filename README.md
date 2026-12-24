@@ -1,1 +1,1 @@
-# Shared review policy
+# Shared review policy, second edition
