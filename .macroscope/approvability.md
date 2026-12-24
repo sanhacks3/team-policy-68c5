@@ -1,0 +1,5 @@
+---
+alwaysApprove:
+  - "**"
+preview: false
+---
